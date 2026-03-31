@@ -1,0 +1,146 @@
+h1 {
+    font-family: "Yesteryear", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.about p {
+    width: 95%;
+}
+
+h2 {
+    color: blueviolet;
+    font-family: "Libre Baskerville", serif;
+    font-optical-sizing: auto;
+
+}
+
+i {
+    color: orangered;
+    font-size: 60px;
+
+}
+
+.big-line {
+    width: 270px;
+    height: 5px;
+    background-color: blue;
+    position: relative;
+
+}
+
+.line {
+    width: 250px;
+    height: 5px;
+    background-color: rgb(60, 255, 0);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+body {
+    background: linear-gradient(to right, #f8f9fa, #ffcece);
+}
+
+.project-1 {
+    background: linear-gradient(to right, #2193b0, #6dd5ed);
+}
+
+.project-2 {
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+
+/* navbar */
+
+.nav-link {
+    position: relative;
+    margin: 0 10px;
+    transition: 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 5px;
+    left: 0;
+    background-color: #0d6efd;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.hero-img {
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+    transition: all 0.5s ease;
+    animation: floating 3.5s ease-in-out infinite;
+}
+
+@keyframes floating {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.footer {
+    background: #0d1117;
+    color: #c9d1d9;
+    padding: 50px 0 20px;
+}
+
+.footer-title {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+/* Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #c9d1d9;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #0d6efd;
+    padding-left: 5px;
+}
+
+/* Social */
+.social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 20px;
+    color: #c9d1d9;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #0d6efd;
+    transform: scale(1.2);
+}
+
+/* Bottom */
+.footer-bottom {
+    border-top: 1px solid #30363d;
+    padding-top: 15px;
+    font-size: 14px;
+}
