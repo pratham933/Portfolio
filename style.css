@@ -7,6 +7,9 @@ h1 {
 .about p {
     width: 95%;
 }
+.bootstrap i {
+    color: indigo;
+}
 
 h2 {
     color: blueviolet;
@@ -15,11 +18,7 @@ h2 {
 
 }
 
-i {
-    color: orangered;
-    font-size: 60px;
 
-}
 
 .big-line {
     width: 270px;
@@ -144,3 +143,31 @@ body {
     padding-top: 15px;
     font-size: 14px;
 }
+
+.card-hover{
+    transition: all 0.3s ease;
+    
+}
+
+.card-hover:hover {
+    transform: translateY(-15px);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-skill {
+    transition: all 0.3s ease;
+}
+
+.card-skill:hover {
+    transform: translateY(-10px);
+  
+}
+
+.card-hover img{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+   object-position: center 50%;
+
+}
+
